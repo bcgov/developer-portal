@@ -1,7 +1,7 @@
 # From https://github.com/janus-idp/backstage-showcase/
 # Stage 1 - Build nodejs skeleton
 
-FROM registry.access.redhat.com/ubi9/nodejs-22:9.7-1771865410 AS skeleton
+FROM registry.access.redhat.com/ubi9/nodejs-22:9.9-1797447388 AS skeleton
 USER 0
 
 RUN dnf install -y -q --allowerasing --nobest \
@@ -58,7 +58,7 @@ COPY $EXTERNAL_SOURCE/app-config.yaml  \
 RUN "$YARN" workspaces focus --all --production && "$YARN" cache clean
 
 # Stage 5 - Build the runner image 
-FROM registry.access.redhat.com/ubi9/nodejs-22-minimal:9.7-1771388883 AS runner
+FROM registry.access.redhat.com/ubi9/nodejs-22-minimal:9.9-1797485546 AS runner
 USER 0
 
 # Env vars
