@@ -41,7 +41,7 @@ To run locally:
 To run against a dev instance:
 
 - Set the `PLAYWRIGHT_URL` to your dev instance when running the test
-- `PLAYWRIGHT_URL=https://dev.example.org yarn test:e2e`
+- `CI=true PLAYWRIGHT_URL=https://dev.example.org yarn test:e2e`
 
 ### Dockerfile
 
